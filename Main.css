@@ -1,0 +1,8 @@
+button {
+    
+    transition: all 3 ease 1;
+    
+}
+button:hover {
+    background-color: aqua;
+}

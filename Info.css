@@ -1,0 +1,33 @@
+body {
+    background-color: #85C7C5
+}
+
+div{
+    display: flex;
+    background-color: #f7802a;
+    border-radius: 42px;
+}
+
+.pading {
+    color: #FFFFFF;
+    padding: 10px;
+    
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    color: #E27C61;
+        
+}
+
+.pading:hover {
+    color: #ffabab;
+    padding: 10px;
+    
+}
+h1:hover {
+    display: flex;
+    justify-content: center;
+    color: #ff3500;
+        
+}
